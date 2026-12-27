@@ -17,7 +17,7 @@
     "node": ">=22.13.0"
   },
   "dependencies": {
-    "@e2b/code-interpreter": "^1.5.1",
+    "@e2b/code-interpreter": "^2.0.0",
     "@mastra/core": "latest",
     "@mastra/fastembed": "latest",
     "@mastra/libsql": "latest",
